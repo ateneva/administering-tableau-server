@@ -3,6 +3,7 @@ name: PR Linting Checks
 on:
   pull_request:
     types: [opened, synchronize, reopened]
+  workflow_dispatch:  # Allows manual runs from the GitHub Actions tab.
 
 permissions:
   contents: read
